@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "WebSearch",
+      "Bash(cd \"d:\\\\a_document\\\\hello-agent-exercise\" && mkdir -p \\\\ *)"
+    ]
+  }
+}
